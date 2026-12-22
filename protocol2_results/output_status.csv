@@ -1,0 +1,49 @@
+model,method,condition,status,count
+3B,Full policy,adversarial,valid,1008
+3B,KG RAG,adversarial,valid,1004
+3B,KG RAG,adversarial,explicit insufficient,3
+3B,KG RAG,adversarial,malformed JSON,1
+3B,Parser,adversarial,valid,1008
+3B,Text RAG,adversarial,valid,1004
+3B,Text RAG,adversarial,malformed JSON,4
+3B,Vanilla,adversarial,valid,636
+3B,Vanilla,adversarial,explicit insufficient,372
+3B,Full policy CF,counterfactual,valid,1008
+3B,Full policy,paraphrase,valid,1008
+3B,Parser,paraphrase,valid,927
+3B,Parser,paraphrase,invalid field,81
+3B,Full policy,standard,valid,1008
+3B,KG RAG,standard,valid,1008
+3B,Parser,standard,valid,1007
+3B,Parser,standard,missing field,1
+3B,Text RAG,standard,malformed JSON,2
+3B,Text RAG,standard,valid,1006
+3B,Vanilla,standard,valid,932
+3B,Vanilla,standard,explicit insufficient,76
+14B,Full policy,adversarial,explicit insufficient,960
+14B,Full policy,adversarial,valid,48
+14B,KG RAG,adversarial,explicit insufficient,900
+14B,KG RAG,adversarial,valid,108
+14B,Parser,adversarial,valid,983
+14B,Parser,adversarial,missing field,25
+14B,Text RAG,adversarial,explicit insufficient,885
+14B,Text RAG,adversarial,valid,123
+14B,Vanilla,adversarial,explicit insufficient,805
+14B,Vanilla,adversarial,valid,202
+14B,Vanilla,adversarial,malformed JSON,1
+14B,Full policy CF,counterfactual,valid,1008
+14B,Full policy,paraphrase,explicit insufficient,933
+14B,Full policy,paraphrase,valid,74
+14B,Full policy,paraphrase,malformed JSON,1
+14B,Parser,paraphrase,valid,923
+14B,Parser,paraphrase,invalid field,21
+14B,Parser,paraphrase,missing field,64
+14B,Full policy,standard,explicit insufficient,980
+14B,Full policy,standard,valid,28
+14B,KG RAG,standard,explicit insufficient,953
+14B,KG RAG,standard,valid,55
+14B,Parser,standard,valid,998
+14B,Parser,standard,missing field,10
+14B,Text RAG,standard,explicit insufficient,942
+14B,Text RAG,standard,valid,66
+14B,Vanilla,standard,explicit insufficient,1008

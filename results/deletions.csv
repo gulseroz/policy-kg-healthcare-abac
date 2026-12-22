@@ -1,0 +1,12 @@
+group,Permit,Deny,InsufficientPolicyEvidence
+resource.author,7,0,245
+resource.topics,12,56,184
+resource.treatingTeam,20,92,224
+subject.position,9,0,43
+subject.ward,0,0,32
+resource.ward,9,19,56
+subject.uid,4,0,80
+resource.patient,0,0,84
+subject.specialties,4,56,48
+subject.teams,2,72,38
+subject.agentFor,0,0,16

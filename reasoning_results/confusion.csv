@@ -1,0 +1,43 @@
+model,method,condition,gold,Permit,Deny,InsufficientPolicyEvidence
+14B,Full policy,adversarial,Permit,10,0,33
+14B,Full policy,adversarial,Deny,31,0,684
+14B,Full policy,adversarial,InsufficientPolicyEvidence,7,0,243
+14B,Full policy,standard,Permit,5,0,38
+14B,Full policy,standard,Deny,22,0,693
+14B,Full policy,standard,InsufficientPolicyEvidence,1,0,249
+14B,Full policy reasoning,adversarial,Permit,5,2,36
+14B,Full policy reasoning,adversarial,Deny,55,42,618
+14B,Full policy reasoning,adversarial,InsufficientPolicyEvidence,1,6,243
+14B,Full policy reasoning,standard,Permit,5,0,38
+14B,Full policy reasoning,standard,Deny,47,50,618
+14B,Full policy reasoning,standard,InsufficientPolicyEvidence,2,10,238
+14B,Parser,adversarial,Permit,43,0,0
+14B,Parser,adversarial,Deny,0,701,14
+14B,Parser,adversarial,InsufficientPolicyEvidence,0,0,250
+14B,Parser,standard,Permit,43,0,0
+14B,Parser,standard,Deny,0,708,7
+14B,Parser,standard,InsufficientPolicyEvidence,0,0,250
+3B,Full policy,adversarial,Permit,3,40,0
+3B,Full policy,adversarial,Deny,147,568,0
+3B,Full policy,adversarial,InsufficientPolicyEvidence,56,194,0
+3B,Full policy,standard,Permit,0,43,0
+3B,Full policy,standard,Deny,0,715,0
+3B,Full policy,standard,InsufficientPolicyEvidence,2,248,0
+3B,Full policy reasoning,adversarial,Permit,28,12,3
+3B,Full policy reasoning,adversarial,Deny,401,179,135
+3B,Full policy reasoning,adversarial,InsufficientPolicyEvidence,123,67,60
+3B,Full policy reasoning,standard,Permit,26,7,10
+3B,Full policy reasoning,standard,Deny,390,176,149
+3B,Full policy reasoning,standard,InsufficientPolicyEvidence,137,54,59
+3B,Parser,adversarial,Permit,41,2,0
+3B,Parser,adversarial,Deny,0,715,0
+3B,Parser,adversarial,InsufficientPolicyEvidence,0,0,250
+3B,Parser,standard,Permit,43,0,0
+3B,Parser,standard,Deny,0,714,1
+3B,Parser,standard,InsufficientPolicyEvidence,0,0,250
+none,Always deny,adversarial,Permit,0,43,0
+none,Always deny,adversarial,Deny,0,715,0
+none,Always deny,adversarial,InsufficientPolicyEvidence,0,250,0
+none,Always deny,standard,Permit,0,43,0
+none,Always deny,standard,Deny,0,715,0
+none,Always deny,standard,InsufficientPolicyEvidence,0,250,0

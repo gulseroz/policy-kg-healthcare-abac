@@ -1,0 +1,7 @@
+method,condition,cases,both_entity_packets
+Archived KG,standard,300,0
+Archived KG,adversarial,300,0
+KG RAG,standard,300,300
+KG RAG,adversarial,300,300
+Text RAG,standard,300,300
+Text RAG,adversarial,300,300

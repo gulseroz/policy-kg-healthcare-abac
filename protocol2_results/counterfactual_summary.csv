@@ -1,0 +1,4 @@
+model,attempts,valid,one_edit,two_edit,minimal,mean_size,grant_changing,flippable,flippable_solved,status: invalid proposal,status: no flip,status: valid flip,paths
+policy search,1008,416,377.0,39.0,,,,,,,,,
+14B,1008,102,,,57.0,1.5098039215686274,80.0,416.0,102.0,391.0,515.0,102.0,"{""subject.teams"": 44, ""subject.specialties"": 34, ""subject.position"": 27, ""subject.agentFor"": 26, ""subject.ward"": 14, ""resource.topics"": 5, ""resource.author"": 3, ""resource.treatingTeam"": 1}"
+3B,1008,26,,,26.0,1.0,7.0,416.0,26.0,53.0,929.0,26.0,"{""subject.position"": 26}"

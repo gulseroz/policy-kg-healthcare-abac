@@ -1,0 +1,11 @@
+# Local analysis: structured audit, rescoring, tables and tests (no GPU needed)
+networkx==3.4.2
+pydantic==2.12.4
+pandas>=2.0,<3
+numpy
+matplotlib
+
+# Model runs only (the Colab notebooks install these on an A100 runtime)
+# torch
+# transformers==4.51.3
+# accelerate==1.6.0

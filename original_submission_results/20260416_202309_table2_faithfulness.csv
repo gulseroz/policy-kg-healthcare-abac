@@ -1,0 +1,5 @@
+Method,GF (%),Prec_rule (%),Prec_attr (%),KGHallu (%)
+KGRAG,100.0,58.33,58.33,0.0
+PolicyKGGuardrails,100.0,100.0,100.0,0.0
+TextRAG,10.67,40.67,7.71,77.67
+VanillaLLM,13.0,1.67,3.67,87.0

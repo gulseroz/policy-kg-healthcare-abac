@@ -1,0 +1,5 @@
+Method,Acc (%),FPR (%),FNR (%),Abstain (%)
+KGRAG,25.67,0.0,0.0,100.0
+PolicyKGGuardrails,100.0,0.0,0.0,25.67
+TextRAG,63.0,2.67,4.33,9.33
+VanillaLLM,68.33,0.0,6.0,0.0

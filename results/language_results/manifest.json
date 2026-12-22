@@ -1,0 +1,45 @@
+{
+  "protocol": {
+    "decoding": "greedy-fp16",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "protocol": 1,
+    "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+    "source_sha256": {
+      "archived_prompts.py": "fda5bfea8e3bd7e2cef6fe2a411d69557f505015163276e9d4287a8a4deb56e3",
+      "inference.py": "94b6be95ddd482e5e4196c750937b442fba583224c169a3888fd6fc4753fd181",
+      "policy.py": "6a4fec287d35ef64dee391b355aae2acd9b72f476a777da440f06583759d9ee4",
+      "study.py": "78ea70abc0bf1e56ec147b92ffbc41876d36ce3fd34ae2a99c9286237bc131e0"
+    },
+    "upstream": "3539fc9cc153f6084f9590f0aa08dca00d105fe2",
+    "versions": {
+      "accelerate": "1.6.0",
+      "networkx": "3.4.2",
+      "pydantic": "2.12.4",
+      "transformers": "4.51.3"
+    }
+  },
+  "session 0": {
+    "python": "3.13.16",
+    "gpu": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "batch": 8
+  },
+  "session 3192": {
+    "python": "3.13.16",
+    "gpu": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "batch": 8
+  },
+  "session 4392": {
+    "python": "3.13.16",
+    "gpu": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "batch": 8
+  },
+  "session 4808": {
+    "python": "3.13.16",
+    "gpu": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "batch": 8
+  }
+}

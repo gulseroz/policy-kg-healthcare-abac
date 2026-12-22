@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article."
+title: "policy-kg-healthcare-abac: code and model outputs for Policy Knowledge Graphs for Language Model Assistance in Healthcare Access Control"
+authors:
+  - family-names: Oz
+    given-names: Gulser
+    affiliation: "Iğdır University"
+  - family-names: Keskin
+    given-names: Fesih
+    affiliation: "Siirt University"
+repository-code: "https://github.com/gulseroz/policy-kg-healthcare-abac"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Policy Knowledge Graphs for Language Model Assistance in Healthcare Access Control"
+  authors:
+    - family-names: Oz
+      given-names: Gulser
+    - family-names: Keskin
+      given-names: Fesih
+  journal: "International Journal of Intelligent Systems"
+  status: submitted

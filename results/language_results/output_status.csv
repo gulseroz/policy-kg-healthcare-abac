@@ -1,0 +1,46 @@
+cohort,method,condition,status,count
+all,Always abstain,adversarial,deterministic,1008
+all,Always abstain,standard,deterministic,1008
+all,Always deny,adversarial,deterministic,1008
+all,Always deny,standard,deterministic,1008
+all,Full policy,adversarial,valid,1008
+all,Full policy,standard,valid,1008
+all,KG RAG,adversarial,valid,1008
+all,KG RAG,standard,valid,1008
+all,Parser,adversarial,valid,1008
+all,Parser,standard,valid,987
+all,Parser,standard,missing field,21
+all,Structured,adversarial,deterministic,1008
+all,Structured,standard,deterministic,1008
+all,Text RAG,adversarial,valid,1008
+all,Text RAG,standard,valid,1006
+all,Text RAG,standard,malformed JSON,2
+all,Vanilla,adversarial,valid,581
+all,Vanilla,adversarial,explicit insufficient,246
+all,Vanilla,adversarial,malformed JSON,181
+all,Vanilla,standard,malformed JSON,721
+all,Vanilla,standard,valid,287
+first300,Always abstain,adversarial,deterministic,300
+first300,Always abstain,standard,deterministic,300
+first300,Always deny,adversarial,deterministic,300
+first300,Always deny,standard,deterministic,300
+first300,Archived KG,adversarial,explicit insufficient,300
+first300,Archived KG,standard,explicit insufficient,300
+first300,Archived vanilla,adversarial,valid,300
+first300,Archived vanilla,standard,valid,300
+first300,Full policy,adversarial,valid,300
+first300,Full policy,standard,valid,300
+first300,KG RAG,adversarial,valid,300
+first300,KG RAG,standard,valid,300
+first300,Parser,adversarial,valid,300
+first300,Parser,standard,valid,300
+first300,Structured,adversarial,deterministic,300
+first300,Structured,standard,deterministic,300
+first300,Text RAG,adversarial,valid,300
+first300,Text RAG,standard,valid,298
+first300,Text RAG,standard,malformed JSON,2
+first300,Vanilla,adversarial,valid,186
+first300,Vanilla,adversarial,explicit insufficient,79
+first300,Vanilla,adversarial,malformed JSON,35
+first300,Vanilla,standard,malformed JSON,199
+first300,Vanilla,standard,valid,101

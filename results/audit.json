@@ -1,0 +1,186 @@
+{
+  "cohorts": {
+    "complete": {
+      "InsufficientPolicyEvidence": 250,
+      "Deny": 715,
+      "Permit": 43
+    },
+    "deleted": {
+      "InsufficientPolicyEvidence": 1050,
+      "Permit": 67,
+      "Deny": 295
+    }
+  },
+  "eligible_missing": {
+    "complete": {
+      "InsufficientPolicyEvidence": 250,
+      "Permit": 31,
+      "Deny": 39
+    },
+    "deleted": {
+      "InsufficientPolicyEvidence": 1050,
+      "Permit": 67,
+      "Deny": 295
+    }
+  },
+  "reference_matches": {
+    "complete": 1008,
+    "deleted": 1412
+  },
+  "verified_contracts": {
+    "complete": 1008,
+    "deleted": 1412
+  },
+  "operator_changes": {
+    "complete": 0,
+    "deleted": 0
+  },
+  "upstream": {
+    "InsufficientPolicyEvidence": {
+      "Deny": 250
+    },
+    "Deny": {
+      "Deny": 715
+    },
+    "Permit": {
+      "Permit": 43
+    }
+  },
+  "transitions": {
+    "InsufficientPolicyEvidence": {
+      "InsufficientPolicyEvidence": 680
+    },
+    "Permit": {
+      "InsufficientPolicyEvidence": 93,
+      "Permit": 67
+    },
+    "Deny": {
+      "InsufficientPolicyEvidence": 277,
+      "Deny": 295
+    }
+  },
+  "deletions": {
+    "resource.author": {
+      "InsufficientPolicyEvidence": 245,
+      "Permit": 7
+    },
+    "resource.topics": {
+      "InsufficientPolicyEvidence": 184,
+      "Permit": 12,
+      "Deny": 56
+    },
+    "resource.treatingTeam": {
+      "InsufficientPolicyEvidence": 224,
+      "Permit": 20,
+      "Deny": 92
+    },
+    "subject.position": {
+      "InsufficientPolicyEvidence": 43,
+      "Permit": 9
+    },
+    "subject.ward": {
+      "InsufficientPolicyEvidence": 32
+    },
+    "resource.ward": {
+      "InsufficientPolicyEvidence": 56,
+      "Permit": 9,
+      "Deny": 19
+    },
+    "subject.uid": {
+      "InsufficientPolicyEvidence": 80,
+      "Permit": 4
+    },
+    "resource.patient": {
+      "InsufficientPolicyEvidence": 84
+    },
+    "subject.specialties": {
+      "Permit": 4,
+      "InsufficientPolicyEvidence": 48,
+      "Deny": 56
+    },
+    "subject.teams": {
+      "Permit": 2,
+      "Deny": 72,
+      "InsufficientPolicyEvidence": 38
+    },
+    "subject.agentFor": {
+      "InsufficientPolicyEvidence": 16
+    }
+  },
+  "first300": {
+    "InsufficientPolicyEvidence": 77,
+    "Deny": 205,
+    "Permit": 18
+  },
+  "examples": {
+    "InsufficientPolicyEvidence": {
+      "case": "complete::oncNurse1::read::oncPat1oncItem",
+      "missing": [
+        "subject.specialties",
+        "subject.teams"
+      ],
+      "explanation": "Decision: InsufficientPolicyEvidence. Missing attributes prevent a deterministic answer: subject.specialties, subject.teams. R6 could not be fully evaluated because subject specialties cover every resource topic; subject teams overlap resource treatingTeam."
+    },
+    "Permit": {
+      "case": "complete::oncNurse1::addItem::oncPat1HR",
+      "missing": [
+        "subject.teams"
+      ],
+      "explanation": "Decision: Permit. R1 matched because action is addItem; resource type is HR; subject position is nurse; subject ward equals resource ward."
+    },
+    "Deny": {
+      "case": "complete::oncDoc1::addItem::carPat1HR",
+      "missing": [
+        "subject.ward"
+      ],
+      "explanation": "Decision: Deny. No permit rule matched. R1 failed because subject position is nurse | R2 failed because subject teams overlap resource treatingTeam."
+    }
+  },
+  "counterfactual": {
+    "attempts": 200,
+    "flips": 200,
+    "minimal": 200,
+    "sizes": {
+      "1": 200
+    }
+  },
+  "upstream_commit": "3539fc9cc153f6084f9590f0aa08dca00d105fe2",
+  "retrieval_contexts": [
+    {
+      "method": "Archived KG",
+      "condition": "standard",
+      "cases": 300,
+      "both_entity_packets": 0
+    },
+    {
+      "method": "Archived KG",
+      "condition": "adversarial",
+      "cases": 300,
+      "both_entity_packets": 0
+    },
+    {
+      "method": "KG RAG",
+      "condition": "standard",
+      "cases": 300,
+      "both_entity_packets": 300
+    },
+    {
+      "method": "KG RAG",
+      "condition": "adversarial",
+      "cases": 300,
+      "both_entity_packets": 300
+    },
+    {
+      "method": "Text RAG",
+      "condition": "standard",
+      "cases": 300,
+      "both_entity_packets": 300
+    },
+    {
+      "method": "Text RAG",
+      "condition": "adversarial",
+      "cases": 300,
+      "both_entity_packets": 300
+    }
+  ]
+}

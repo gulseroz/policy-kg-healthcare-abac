@@ -1,0 +1,11 @@
+model,condition,status,count
+3B,adversarial,explicit insufficient,197
+3B,adversarial,valid,810
+3B,adversarial,malformed JSON,1
+3B,standard,valid,790
+3B,standard,explicit insufficient,217
+3B,standard,malformed JSON,1
+14B,adversarial,explicit insufficient,897
+14B,adversarial,valid,111
+14B,standard,explicit insufficient,894
+14B,standard,valid,114

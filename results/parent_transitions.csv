@@ -1,0 +1,4 @@
+group,Permit,Deny,InsufficientPolicyEvidence
+InsufficientPolicyEvidence,0,0,680
+Permit,67,0,93
+Deny,0,295,277

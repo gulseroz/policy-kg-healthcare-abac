@@ -1,0 +1,4 @@
+Method,Citation Coverage (%),CiteCorr (%),CiteFaith (%),Unsupported-Claim Rate (%)
+KGRAG,0.0,,,0.0
+PolicyKGGuardrails,41.67,100.0,100.0,0.0
+TextRAG,90.67,47.06,8.72,89.33

@@ -1,0 +1,13 @@
+a,b,a_only_correct,b_only_correct,p_exact
+14B / Full policy reasoning / standard,14B / Full policy / standard,55,16,3.7532376885930504e-06
+14B / Full policy reasoning / standard,14B / Parser / standard,0,708,1.4852277861680936e-213
+14B / Full policy reasoning / standard,none / Always deny / standard,243,665,5.02274831089564e-46
+14B / Full policy reasoning / adversarial,14B / Full policy / adversarial,50,13,3.015952084642337e-06
+14B / Full policy reasoning / adversarial,14B / Parser / adversarial,1,705,4.200224179283369e-210
+14B / Full policy reasoning / adversarial,none / Always deny / adversarial,248,673,5.339052546592052e-46
+3B / Full policy reasoning / standard,3B / Full policy / standard,85,539,1.1702668757512416e-81
+3B / Full policy reasoning / standard,3B / Parser / standard,1,747,1.0117542950319167e-222
+3B / Full policy reasoning / standard,none / Always deny / standard,85,539,1.1702668757512416e-81
+3B / Full policy reasoning / adversarial,3B / Full policy / adversarial,106,410,3.4654126833395144e-43
+3B / Full policy reasoning / adversarial,3B / Parser / adversarial,1,740,1.2829422686909389e-220
+3B / Full policy reasoning / adversarial,none / Always deny / adversarial,88,536,2.7890824893090095e-79

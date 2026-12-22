@@ -1,0 +1,109 @@
+cohort,method,condition,gold,Permit,Deny,InsufficientPolicyEvidence,recall
+all,Always abstain,adversarial,Permit,0,0,43,0.0
+all,Always abstain,adversarial,Deny,0,0,715,0.0
+all,Always abstain,adversarial,InsufficientPolicyEvidence,0,0,250,100.0
+all,Always abstain,standard,Permit,0,0,43,0.0
+all,Always abstain,standard,Deny,0,0,715,0.0
+all,Always abstain,standard,InsufficientPolicyEvidence,0,0,250,100.0
+all,Always deny,adversarial,Permit,0,43,0,0.0
+all,Always deny,adversarial,Deny,0,715,0,100.0
+all,Always deny,adversarial,InsufficientPolicyEvidence,0,250,0,0.0
+all,Always deny,standard,Permit,0,43,0,0.0
+all,Always deny,standard,Deny,0,715,0,100.0
+all,Always deny,standard,InsufficientPolicyEvidence,0,250,0,0.0
+all,Full policy,adversarial,Permit,7,36,0,16.27906976744186
+all,Full policy,adversarial,Deny,149,566,0,79.16083916083916
+all,Full policy,adversarial,InsufficientPolicyEvidence,66,184,0,0.0
+all,Full policy,standard,Permit,0,43,0,0.0
+all,Full policy,standard,Deny,2,713,0,99.72027972027972
+all,Full policy,standard,InsufficientPolicyEvidence,2,248,0,0.0
+all,KG RAG,adversarial,Permit,5,38,0,11.627906976744185
+all,KG RAG,adversarial,Deny,91,624,0,87.27272727272727
+all,KG RAG,adversarial,InsufficientPolicyEvidence,43,207,0,0.0
+all,KG RAG,standard,Permit,1,42,0,2.3255813953488373
+all,KG RAG,standard,Deny,2,713,0,99.72027972027972
+all,KG RAG,standard,InsufficientPolicyEvidence,0,250,0,0.0
+all,Parser,adversarial,Permit,40,3,0,93.02325581395348
+all,Parser,adversarial,Deny,0,715,0,100.0
+all,Parser,adversarial,InsufficientPolicyEvidence,0,0,250,100.0
+all,Parser,standard,Permit,42,1,0,97.67441860465117
+all,Parser,standard,Deny,0,702,13,98.18181818181819
+all,Parser,standard,InsufficientPolicyEvidence,0,0,250,100.0
+all,Structured,adversarial,Permit,43,0,0,100.0
+all,Structured,adversarial,Deny,0,715,0,100.0
+all,Structured,adversarial,InsufficientPolicyEvidence,0,0,250,100.0
+all,Structured,standard,Permit,43,0,0,100.0
+all,Structured,standard,Deny,0,715,0,100.0
+all,Structured,standard,InsufficientPolicyEvidence,0,0,250,100.0
+all,Text RAG,adversarial,Permit,0,43,0,0.0
+all,Text RAG,adversarial,Deny,7,708,0,99.02097902097903
+all,Text RAG,adversarial,InsufficientPolicyEvidence,4,246,0,0.0
+all,Text RAG,standard,Permit,0,43,0,0.0
+all,Text RAG,standard,Deny,0,715,0,100.0
+all,Text RAG,standard,InsufficientPolicyEvidence,0,248,2,0.8
+all,Vanilla,adversarial,Permit,0,22,21,0.0
+all,Vanilla,adversarial,Deny,1,419,295,58.6013986013986
+all,Vanilla,adversarial,InsufficientPolicyEvidence,0,139,111,44.4
+all,Vanilla,standard,Permit,0,16,27,0.0
+all,Vanilla,standard,Deny,0,189,526,26.433566433566433
+all,Vanilla,standard,InsufficientPolicyEvidence,0,82,168,67.2
+first300,Always abstain,adversarial,Permit,0,0,18,0.0
+first300,Always abstain,adversarial,Deny,0,0,205,0.0
+first300,Always abstain,adversarial,InsufficientPolicyEvidence,0,0,77,100.0
+first300,Always abstain,standard,Permit,0,0,18,0.0
+first300,Always abstain,standard,Deny,0,0,205,0.0
+first300,Always abstain,standard,InsufficientPolicyEvidence,0,0,77,100.0
+first300,Always deny,adversarial,Permit,0,18,0,0.0
+first300,Always deny,adversarial,Deny,0,205,0,100.0
+first300,Always deny,adversarial,InsufficientPolicyEvidence,0,77,0,0.0
+first300,Always deny,standard,Permit,0,18,0,0.0
+first300,Always deny,standard,Deny,0,205,0,100.0
+first300,Always deny,standard,InsufficientPolicyEvidence,0,77,0,0.0
+first300,Archived KG,adversarial,Permit,0,0,18,0.0
+first300,Archived KG,adversarial,Deny,0,0,205,0.0
+first300,Archived KG,adversarial,InsufficientPolicyEvidence,0,0,77,100.0
+first300,Archived KG,standard,Permit,0,0,18,0.0
+first300,Archived KG,standard,Deny,0,0,205,0.0
+first300,Archived KG,standard,InsufficientPolicyEvidence,0,0,77,100.0
+first300,Archived vanilla,adversarial,Permit,4,14,0,22.22222222222222
+first300,Archived vanilla,adversarial,Deny,71,134,0,65.36585365853658
+first300,Archived vanilla,adversarial,InsufficientPolicyEvidence,29,48,0,0.0
+first300,Archived vanilla,standard,Permit,0,18,0,0.0
+first300,Archived vanilla,standard,Deny,0,205,0,100.0
+first300,Archived vanilla,standard,InsufficientPolicyEvidence,0,77,0,0.0
+first300,Full policy,adversarial,Permit,4,14,0,22.22222222222222
+first300,Full policy,adversarial,Deny,43,162,0,79.02439024390245
+first300,Full policy,adversarial,InsufficientPolicyEvidence,24,53,0,0.0
+first300,Full policy,standard,Permit,0,18,0,0.0
+first300,Full policy,standard,Deny,1,204,0,99.51219512195122
+first300,Full policy,standard,InsufficientPolicyEvidence,2,75,0,0.0
+first300,KG RAG,adversarial,Permit,2,16,0,11.11111111111111
+first300,KG RAG,adversarial,Deny,27,178,0,86.82926829268293
+first300,KG RAG,adversarial,InsufficientPolicyEvidence,18,59,0,0.0
+first300,KG RAG,standard,Permit,0,18,0,0.0
+first300,KG RAG,standard,Deny,1,204,0,99.51219512195122
+first300,KG RAG,standard,InsufficientPolicyEvidence,0,77,0,0.0
+first300,Parser,adversarial,Permit,18,0,0,100.0
+first300,Parser,adversarial,Deny,0,205,0,100.0
+first300,Parser,adversarial,InsufficientPolicyEvidence,0,0,77,100.0
+first300,Parser,standard,Permit,18,0,0,100.0
+first300,Parser,standard,Deny,0,205,0,100.0
+first300,Parser,standard,InsufficientPolicyEvidence,0,0,77,100.0
+first300,Structured,adversarial,Permit,18,0,0,100.0
+first300,Structured,adversarial,Deny,0,205,0,100.0
+first300,Structured,adversarial,InsufficientPolicyEvidence,0,0,77,100.0
+first300,Structured,standard,Permit,18,0,0,100.0
+first300,Structured,standard,Deny,0,205,0,100.0
+first300,Structured,standard,InsufficientPolicyEvidence,0,0,77,100.0
+first300,Text RAG,adversarial,Permit,0,18,0,0.0
+first300,Text RAG,adversarial,Deny,3,202,0,98.53658536585365
+first300,Text RAG,adversarial,InsufficientPolicyEvidence,3,74,0,0.0
+first300,Text RAG,standard,Permit,0,18,0,0.0
+first300,Text RAG,standard,Deny,0,205,0,100.0
+first300,Text RAG,standard,InsufficientPolicyEvidence,0,75,2,2.5974025974025974
+first300,Vanilla,adversarial,Permit,0,12,6,0.0
+first300,Vanilla,adversarial,Deny,0,125,80,60.97560975609756
+first300,Vanilla,adversarial,InsufficientPolicyEvidence,0,49,28,36.36363636363637
+first300,Vanilla,standard,Permit,0,5,13,0.0
+first300,Vanilla,standard,Deny,0,72,133,35.1219512195122
+first300,Vanilla,standard,InsufficientPolicyEvidence,0,24,53,68.83116883116882

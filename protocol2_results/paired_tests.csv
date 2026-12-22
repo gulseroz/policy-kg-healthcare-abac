@@ -1,0 +1,51 @@
+comparison,a,b,a_only_correct,b_only_correct,p_exact
+parser vs baseline,14B / Parser / standard,14B / Vanilla / standard,751,0,1.688508503057271e-226
+parser vs baseline,14B / Parser / standard,14B / Text RAG / standard,729,0,7.082117968407124e-220
+parser vs baseline,14B / Parser / standard,14B / KG RAG / standard,728,0,1.4164235936814247e-219
+parser vs baseline,14B / Parser / standard,14B / Full policy / standard,747,0,2.7016136048916335e-225
+parser vs baseline,14B / Parser / standard,none / Always deny / standard,293,7,4.066820715814842e-77
+parser vs baseline,14B / Parser / adversarial,14B / Vanilla / adversarial,795,0,9.598059608932038e-240
+parser vs baseline,14B / Parser / adversarial,14B / Text RAG / adversarial,742,0,8.645163535653227e-224
+parser vs baseline,14B / Parser / adversarial,14B / KG RAG / adversarial,713,4,3.185552058809171e-206
+parser vs baseline,14B / Parser / adversarial,14B / Full policy / adversarial,741,0,1.7290327071306454e-223
+parser vs baseline,14B / Parser / adversarial,none / Always deny / adversarial,293,14,4.516452716299481e-69
+parser vs baseline,14B / Parser / paraphrase,14B / Full policy / paraphrase,695,68,8.715192601453465e-132
+parser vs baseline,14B / Parser / paraphrase,none / Always deny / paraphrase,216,58,1.3984726067917012e-22
+wording,14B / Parser / standard,14B / Parser / adversarial,14,7,0.18924713134765625
+wording,14B / Parser / standard,14B / Parser / paraphrase,135,7,7.51433877966739e-32
+wording,14B / Vanilla / standard,14B / Vanilla / adversarial,53,2,8.554268404736831e-14
+wording,14B / Text RAG / standard,14B / Text RAG / adversarial,28,8,0.0011932429624721408
+wording,14B / KG RAG / standard,14B / KG RAG / adversarial,16,28,0.09614175442061423
+wording,14B / Full policy / standard,14B / Full policy / adversarial,7,6,1.0
+wording,14B / Full policy / standard,14B / Full policy / paraphrase,17,9,0.16863754391670227
+parser vs baseline,3B / Parser / standard,3B / Vanilla / standard,341,1,7.657122562691803e-101
+parser vs baseline,3B / Parser / standard,3B / Text RAG / standard,291,1,7.364425652901037e-86
+parser vs baseline,3B / Parser / standard,3B / KG RAG / standard,293,1,1.8536736924964215e-86
+parser vs baseline,3B / Parser / standard,3B / Full policy / standard,293,1,1.8536736924964215e-86
+parser vs baseline,3B / Parser / standard,none / Always deny / standard,293,1,1.8536736924964215e-86
+parser vs baseline,3B / Parser / adversarial,3B / Vanilla / adversarial,464,0,4.1986725672294305e-140
+parser vs baseline,3B / Parser / adversarial,3B / Text RAG / adversarial,294,0,6.28363963558109e-89
+parser vs baseline,3B / Parser / adversarial,3B / KG RAG / adversarial,371,0,4.15816390625796e-112
+parser vs baseline,3B / Parser / adversarial,3B / Full policy / adversarial,435,0,2.2541451703578456e-131
+parser vs baseline,3B / Parser / adversarial,none / Always deny / adversarial,291,0,5.026911708464872e-88
+parser vs baseline,3B / Parser / paraphrase,3B / Full policy / paraphrase,270,71,1.8531629001285448e-28
+parser vs baseline,3B / Parser / paraphrase,none / Always deny / paraphrase,270,71,1.8531629001285448e-28
+wording,3B / Parser / standard,3B / Parser / adversarial,2,1,1.0
+wording,3B / Parser / standard,3B / Parser / paraphrase,94,1,4.8467614016778965e-27
+wording,3B / Vanilla / standard,3B / Vanilla / adversarial,247,122,7.171070101492799e-11
+wording,3B / Text RAG / standard,3B / Text RAG / adversarial,7,2,0.1796875
+wording,3B / KG RAG / standard,3B / KG RAG / adversarial,88,8,3.673235528056122e-18
+wording,3B / Full policy / standard,3B / Full policy / adversarial,147,3,7.884069497892145e-40
+wording,3B / Full policy / standard,3B / Full policy / paraphrase,0,0,1.0
+model size,14B / Parser / standard,3B / Parser / standard,1,7,0.0703125
+model size,14B / Parser / adversarial,3B / Parser / adversarial,2,14,0.004180908203125
+model size,14B / Parser / paraphrase,3B / Parser / paraphrase,87,128,0.006240451629916304
+model size,14B / Vanilla / standard,3B / Vanilla / standard,237,654,7.869103274865945e-46
+model size,14B / Vanilla / adversarial,3B / Vanilla / adversarial,108,451,8.582972827433584e-51
+model size,14B / Text RAG / standard,3B / Text RAG / standard,270,715,4.825672966961272e-47
+model size,14B / Text RAG / adversarial,3B / Text RAG / adversarial,248,708,6.942933071390006e-52
+model size,14B / KG RAG / standard,3B / KG RAG / standard,267,709,7.465314934499277e-47
+model size,14B / KG RAG / adversarial,3B / KG RAG / adversarial,256,606,1.7472965580385532e-33
+model size,14B / Full policy / standard,3B / Full policy / standard,254,715,2.228672518027255e-51
+model size,14B / Full policy / adversarial,3B / Full policy / adversarial,253,571,4.770248274036393e-29
+model size,14B / Full policy / paraphrase,3B / Full policy / paraphrase,246,715,1.1512980869954738e-53

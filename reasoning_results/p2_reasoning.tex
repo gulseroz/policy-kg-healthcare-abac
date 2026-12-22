@@ -1,0 +1,15 @@
+\begin{table*}[!tbp]\centering
+\caption{Full-policy baseline with the decision first (as in Table~\ref{tab:p2dec}) and with a rule-by-rule analysis written before the decision. Correct counts the exact three-way label out of 1,008. FP counts grants among the 965 gold non-permits. Permit gives granted gold permits out of 43. G/W is grant/withhold accuracy in percent, which treats denial and insufficient evidence alike.}\label{tab:p2reason}
+\small\setlength{\tabcolsep}{4pt}\begin{tabular}{lrrrrrrrrr}
+\toprule
+System & Model & Std. correct & FP & Permit & G/W & Adv. correct & FP & Permit & G/W \\
+\midrule
+Parser + engine & 3B & 1007 & 0 & 43/43 & 100.00 & 1006 & 0 & 41/43 & 99.80 \\
+Parser + engine & 14B & 1001 & 0 & 43/43 & 100.00 & 994 & 0 & 43/43 & 100.00 \\
+Full policy & 3B & 715 & 2 & 0/43 & 95.54 & 571 & 203 & 3/43 & 75.89 \\
+Full policy & 14B & 254 & 23 & 5/43 & 93.95 & 253 & 38 & 10/43 & 92.96 \\
+Full policy, reasoning first & 3B & 261 & 527 & 26/43 & 46.03 & 267 & 524 & 28/43 & 46.53 \\
+Full policy, reasoning first & 14B & 293 & 49 & 5/43 & 91.37 & 290 & 56 & 5/43 & 90.67 \\
+Always deny & -- & 715 & 0 & 0/43 & 95.73 & 715 & 0 & 0/43 & 95.73 \\
+\bottomrule\end{tabular}
+\end{table*}

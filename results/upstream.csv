@@ -1,0 +1,4 @@
+study,Permit,Deny
+Permit,43,0
+Deny,0,715
+InsufficientPolicyEvidence,0,250

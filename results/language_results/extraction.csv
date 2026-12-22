@@ -1,0 +1,5 @@
+cohort,method,condition,n,subject_id,resource_id,action,triple,masked
+all,Parser,adversarial,1008,1008,1005,1008,1005,0
+all,Parser,standard,1008,987,1007,1008,986,8
+first300,Parser,adversarial,300,300,300,300,300,0
+first300,Parser,standard,300,300,300,300,300,0

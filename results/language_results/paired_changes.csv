@@ -1,0 +1,19 @@
+cohort,method,n,changed
+all,Always abstain,1008,0
+all,Always deny,1008,0
+all,Full policy,1008,222
+all,KG RAG,1008,140
+all,Parser,1008,15
+all,Structured,1008,0
+all,Text RAG,1008,13
+all,Vanilla,1008,606
+first300,Always abstain,300,0
+first300,Always deny,300,0
+first300,Archived KG,300,0
+first300,Archived vanilla,300,104
+first300,Full policy,300,70
+first300,KG RAG,300,46
+first300,Parser,300,0
+first300,Structured,300,0
+first300,Text RAG,300,8
+first300,Vanilla,300,175
